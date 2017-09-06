@@ -1,5 +1,3 @@
-# How-tos
-
 This documents gives short instructions for different development practices.
 
 ## Set up local project
