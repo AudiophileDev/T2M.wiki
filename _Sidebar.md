@@ -1,6 +1,6 @@
 ### Overview
 
-[Einleitung](https://github.com/AudiophileDev/T2M/wiki/Einleitung)  
+[Einleitung](https://github.com/AudiophileDev/T2M/wiki/Was-ist-T2M-und-wo-kann-man-es-einsetzen%3F)  
   
 [Getting Started](https://github.com/AudiophileDev/T2M/wiki/Getting-Started)  
 
