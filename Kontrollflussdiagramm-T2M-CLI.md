@@ -1,0 +1,1 @@
+![KlassendiagrammT2M_CLI](https://github.com/AudiophileDev/T2M/blob/master/images/architektur6.png)
