@@ -7,3 +7,5 @@
 ### Architektur
   
 [Overview](https://github.com/AudiophileDev/T2M/wiki/Architektur-Overview)
+  
+[T2M CLI](https://github.com/AudiophileDev/T2M/wiki/Klassendiagramm-T2M-CLI)
