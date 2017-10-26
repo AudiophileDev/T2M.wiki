@@ -1,1 +1,1 @@
-![Alt](images/architektur1.png)
+![Test](images/architektur1.png)
