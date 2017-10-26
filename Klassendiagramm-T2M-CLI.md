@@ -1,0 +1,1 @@
+https://github.com/AudiophileDev/T2M/blob/master/images/architektur4.png
