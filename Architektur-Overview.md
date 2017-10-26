@@ -1,1 +1,1 @@
-![Test](images/architektur1.png)
+![Test](https://github.com/AudiophileDev/T2M/blob/master/images/architektur1.png)
