@@ -15,3 +15,7 @@ Zum benutzen von T2M:
 Zusätzlich kann man noch _"precise search"_ aktivieren:  
   
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type> -p`
+
+Beispiel:  
+  
+`java -jar T2M.jar Artikel1.txt C:\Desktop database.csv -o mp3 -p`
