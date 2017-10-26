@@ -19,3 +19,11 @@ Zusätzlich kann man noch _"precise search"_ aktivieren:
 Beispiel:  
   
 `java -jar T2M.jar Artikel1.txt C:\Desktop database.csv -o mp3 -p`
+
+### Output type
+  
+Als Ausgangsdatei kann man zwischen den Musikformaten .mp3 .mid .wav entscheiden  
+  
+### Precise Search  
+  
+bla bla bla
