@@ -6,7 +6,7 @@ Das T2M Command Line Interface ist das go-to tool zum generieren von textbasiert
 2. Entpacke die .zip Datei
 3. Rufe die App über die Kommandozeile auf
 
-### Getting Started
+### Usage
 
 Zum benutzen von T2M:  
   
