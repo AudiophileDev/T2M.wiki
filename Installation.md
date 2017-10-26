@@ -22,7 +22,7 @@ Beispiel:
 
 ### Output type
   
-Als Ausgangsdatei kann man zwischen den Musikformaten .mp3 .mid .wav entscheiden  
+Als Ausgangsdatei kann man zwischen den Musikformaten _.mp3 .mid .wav_ entscheiden  
   
 ### Precise Search  
   
