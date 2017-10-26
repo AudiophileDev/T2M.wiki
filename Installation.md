@@ -9,7 +9,9 @@ Das T2M Command Line Interface ist das go-to tool zum generieren von textbasiert
 ### Getting Started
 
 Zum benutzen von T2M:  
+  
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type>`
 
 Zusätzlich kann man noch _"precise search"_ aktivieren:  
+  
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type> -p`
