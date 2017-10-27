@@ -1,6 +1,7 @@
 Die Klasse "Composer" fügt die verschiedene MIDI Kanäle vom Rhythmus,der Melodie und den Sound Effekten zusammen. Dafür berechnet es die notwendigen Meta Daten der Musik (Dynamik,Tempo, Tonart).
 
-`public Composer(TextAnalyser analysedText) {
+```java
+public Composer(TextAnalyser analysedText) {
         this.analysedText = analysedText;
         //TODO get key from tendencies
         this.key = new Harmony(analysedText.getSentences()[0].getWords()[0].getName().substring(0, 1), Modes.major, false);
@@ -16,4 +17,5 @@ Die Klasse "Composer" fügt die verschiedene MIDI Kanäle vom Rhythmus,der Melod
         this.trackGenerators = new TrackGenerator[2];
         this.trackGenerators[0] = new MelodyTrack(musicData, analysedText.getSentences(), "noteMapping.csv");
         this.trackGenerators[1] = new RhythmTrack(analysedText);
-}`
+}
+```
