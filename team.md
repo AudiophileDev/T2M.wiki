@@ -11,8 +11,7 @@
     <td>Mitglieder</td>
     <td>Leon Erath 
 
-Daniel Scholz
-
+Daniel Scholz.  
 Simon Niedermayr
 Tobi Wymer
 Marcello Eierman
