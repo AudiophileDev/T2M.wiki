@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <td>Mitglieder</td>
-    <td>Leon Erath 
+    <td>[Leon Erath](https://github.com/LeonErath)   
 
 Daniel Scholz   
 Simon Niedermayr   
