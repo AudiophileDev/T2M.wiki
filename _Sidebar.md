@@ -16,6 +16,12 @@
 
 [Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
 
+### T2M CLI
+
+[Composer](https://github.com/AudiophileDev/T2M/wiki/Composer)
+
+[TextAnalyzer](https://github.com/AudiophileDev/T2M/wiki/TextAnalyzer)
+
 ### Benutzeroberfläche
   
 [Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
