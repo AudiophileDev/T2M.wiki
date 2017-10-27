@@ -10,7 +10,7 @@
   <tr>
     <td>Mitglieder</td>
     <td>
-[Leon Erath](https://github.com/LeonErath)   
+   
 
 Daniel Scholz   
 Simon Niedermayr   
@@ -20,3 +20,5 @@ Ivan Marchuk
 </td>
   </tr>
 </table>
+
+[Leon Erath](https://github.com/LeonErath)
