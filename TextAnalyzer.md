@@ -12,3 +12,30 @@ Danach wird die durchschnittliche Wortlänge berechnet.
             this.avgWordLength[i] = Float.isFinite(avg) ? avg : 0;
 }
 ```
+
+```java
+private String[] splitSentences(String text) {
+        BreakIterator iterator = BreakIterator.getSentenceInstance(Locale.GERMAN);
+        iterator.setText(text);
+        ArrayList<String> sentenceList = new ArrayList<>(text.length() / 6); // Avg word length in german is 5.7
+        int start = iterator.first();
+        for (int end = iterator.next();
+             end != BreakIterator.DONE;
+             start = end, end = iterator.next()) {
+
+            String sentence = text.substring(start, end).trim();
+            // Exclude empty sentences
+            if (sentence.length() > 0) {
+                Stream.of(sentence.split("\n"))
+                        .filter(s -> s.length() > 0 && !s.equals("\r"))
+                        .forEach(sentenceList::add);
+            }
+        }
+        sentenceList.trimToSize(); // Remove unused indices
+
+        // Convert ArrayList to array
+        String[] sentences = new String[sentenceList.size()];
+        sentenceList.toArray(sentences);
+        return sentences;
+}
+```
