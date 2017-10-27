@@ -26,4 +26,8 @@
   
 [Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
 
-[Installation](https://github.com/AudiophileDev/T2M/wiki/BenutzeroberflächeInstallation) 
+[Installation](https://github.com/AudiophileDev/T2M/wiki/BenutzeroberflächeInstallation)
+
+### Über uns
+
+[Das Team](https://github.com/AudiophileDev/T2M/wiki/team) 
