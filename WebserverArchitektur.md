@@ -1,0 +1,1 @@
+![WebserverArchitektur](https://github.com/AudiophileDev/T2M/blob/master/images/architektur5.png)
