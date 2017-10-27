@@ -13,6 +13,8 @@ Danach wird die durchschnittliche Wortlänge berechnet.
 }
 ```
 
+Die Methode splitSentences(String text) zerteilt den Text in einzelne Sätze. Dafür wird der _BreakIterator_ genutzt. Jeder Satz wird in die ArrayList _senteceList_ hinzugefügt. Am Ende wird die ArrayList in ein String Array konvertiert und zurückgegeben.
+
 ```java
 private String[] splitSentences(String text) {
         BreakIterator iterator = BreakIterator.getSentenceInstance(Locale.GERMAN);
