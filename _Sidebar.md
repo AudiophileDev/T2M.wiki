@@ -32,6 +32,4 @@
 
 [Das Team](https://github.com/AudiophileDev/T2M/wiki/team) 
 
-<p align="right">
-  ![Audiophile](https://github.com/AudiophileDev/T2M/blob/master/img/audiophile_logo.png)
-</p>
+![Audiophile](https://github.com/AudiophileDev/T2M/blob/master/img/audiophile_logo.png)
