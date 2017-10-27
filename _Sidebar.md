@@ -8,8 +8,6 @@
 
 [Anforderungen](https://github.com/AudiophileDev/T2M/wiki/Anforderungen)
 
-[Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
-
 ### Architektur
   
 [Overview](https://github.com/AudiophileDev/T2M/wiki/Architektur-Overview)
@@ -17,3 +15,9 @@
 [T2M CLI](https://github.com/AudiophileDev/T2M/wiki/Klassendiagramm-T2M-CLI)
 
 [Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
+
+### Benutzeroberfläche
+  
+[Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
+
+[Installation](https://github.com/AudiophileDev/T2M/wiki/BenutzeroberflächeInstallation) 
