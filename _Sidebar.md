@@ -2,7 +2,11 @@
 
 [Einleitung](https://github.com/AudiophileDev/T2M/wiki/Was-ist-T2M-und-wo-kann-man-es-einsetzen%3F)  
   
-[Getting Started](https://github.com/AudiophileDev/T2M/wiki/Getting-Started)  
+[Getting Started](https://github.com/AudiophileDev/T2M/wiki/Getting-Started) 
+
+[Ziele](https://github.com/AudiophileDev/T2M/wiki/Ziele)
+
+[Anforderungen](https://github.com/AudiophileDev/T2M/wiki/Anforderungen) 
 
 ### Architektur
   
