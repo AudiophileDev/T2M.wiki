@@ -16,13 +16,15 @@
 
 [Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
 
+[Webserver](https://github.com/AudiophileDev/T2M/wiki/WebserverArchitektur)
+
 ### T2M CLI
 
 [Composer](https://github.com/AudiophileDev/T2M/wiki/Composer)
 
 [TextAnalyzer](https://github.com/AudiophileDev/T2M/wiki/TextAnalyzer)
 
-### Benutzeroberfläche
+### Webserver
   
 [Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
 
