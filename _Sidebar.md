@@ -14,7 +14,7 @@
   
 [T2M CLI](https://github.com/AudiophileDev/T2M/wiki/Klassendiagramm-T2M-CLI)
 
-&ensp;[Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
+&ensp;&ensp;[Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
 
 [Webserver](https://github.com/AudiophileDev/T2M/wiki/WebserverArchitektur)
 
