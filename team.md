@@ -10,10 +10,15 @@
   <tr>
     <td>Mitglieder</td>
     <td>Leon Erath  
+
 Daniel Scholz  
+
 Simon Niedermayr  
+
 Tobi Wymer  
-Marcello Eiermann  
+
+Marcello Eiermann 
+ 
 Ivan Marchuk  
 </td>
   </tr>
