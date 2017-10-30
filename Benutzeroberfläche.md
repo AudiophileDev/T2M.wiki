@@ -36,7 +36,38 @@ In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite 
                 include navbar
                 block content
 ### Navbar
-Die navbar
+Die navbar bietet einen einfachen Weg um die Testseite zu navigieren. Sie besteht aus 4 Mixins.
+
+    include navbar-mixins
+
+    +navbar("AudioPhile T2M")
+        +navbar-link("Home", "/", "active")
+        +navbar-link("Playground", "/playground")
+        +navbar-link("Support", "#")
+
+Diese Mixins stellen einen einfacvhen Weg da um Pug Code wieder zu verwenden. Die Navbar Mixins werden folgendermaßen definiert.
+
+    mixin navbar(name)
+        nav.navbar.navbar-default
+            .container
+                .navbar-header
+                    a.navbar-brand #{name}
+                .collapse.navbar-collapse
+                    ul.nav.navbar-nav
+                        block
+
+    mixin navbar-dropdown(name)
+        li.dropdown
+            a(href="#", class="dropdown-toggle", data-toggle="dropdown", role="button") #{name}
+                ul.dropdown-menu
+                     block
+
+    mixin navbar-link(name, link, active)
+        li(class=active)
+            a(href=link) #{name} 
+
+Mehr Infos über Mixins sind [hier](https://pugjs.org/language/mixins.html) zu finden.
+
 # Backend Webserver
 ## Einführung
 
