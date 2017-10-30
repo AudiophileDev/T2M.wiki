@@ -13,8 +13,30 @@ Um die Entwicklung des Frontends zu vereinfachen wird eine sogenannte "Template 
 
 ## Aufbau
 ### Frame
-Jede Seite des Frontends wird von einem Frame umgeben. Dieses Frame beihaltet alle grundlegenden Headerinformationen 
+Jede Seite des Frontends wird von einem Frame umgeben. Dieses Frame beihaltet alle grundlegenden Headerinformationen wie den Titel und das charset der Webseite. Zudem wird die Bootstrap Bibliothek und JQuery als Skript eingebunden.
 
+In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite angezeigt werden. Zunächst wird immer die Navbar angezeigt, darunter dann der Content block.
+
+    doctype
+    html( lang="en" )
+        head
+            title T2M Newssite
+            meta( charset='utf-8' )
+            meta( http-equiv='X-UA-Compatible', content='IE=edge' )
+            meta( name='viewport', content='width=device-width, initial-scale=1.0' )
+            //- Bootswatch Theme
+            link(href="//maxcdn.bootstrapcdn.com/bootswatch/3.3.0/flatly/bootstrap.min.css", rel="stylesheet")
+            script( src='//cdnjs.cloudflare.com/ajax/libs/Chart.js/2.6.0/Chart.bundle.min.js' )
+            script( src='//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js' )
+            script( src='//maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js' )
+
+
+        body(style="padding-bottom:10rem;")
+            .container
+                include navbar
+                block content
+### Navbar
+Die navbar
 # Backend Webserver
 ## Einführung
 
