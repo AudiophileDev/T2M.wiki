@@ -4,6 +4,14 @@ Um eine geeignete Testumgebung für das T2M Tool bereitstellen zu können wurde 
 
 Im folgenden wird der technische Aufbau des Backend Webservers und der dazugehörigen Frontend Weboberfläche beschrieben.
 
+# Frontend
+## Einführung
+
+## Vorraussetzungen
+* [pug.js (2.0.0)](https://github.com/pugjs/pug)
+
+## Aufbau
+
 # Backend Webserver
 ## Einführung
 
@@ -71,11 +79,3 @@ Um eine generierte (Und damit auf dem Backend-System liegende) Sound-Datei von d
 ## Content Handler
 
 ## T2M Modul
-
-# Frontend
-## Einführung
-
-## Vorraussetzungen
-* [pug.js (2.0.0)](https://github.com/pugjs/pug)
-
-## Aufbau
