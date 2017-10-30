@@ -10,6 +10,9 @@ Im folgenden wird der technische Aufbau des Backend Webservers und der dazugehö
 Das Backend wird in Form eines Node.js Webservers mit dem Express Framework bereitgestellt. 
 
 ## Vorraussetzungen
+* [Node.js (8.8.1)](https://nodejs.org)
+* [Express.js (4.16.0)](https://expressjs.com/)
+* [body-parser (1.18.2)](https://github.com/expressjs/body-parser)
 
 ## Routing Pfade
 
