@@ -20,9 +20,10 @@ Das Backend wird in Form eines Node.js Webservers mit dem Express Framework bere
 
 ## T2M Modul
 
-# Backend Webserver
+# Frontend
 ## Einführung
 
 ## Vorraussetzungen
+* [pug.js (2.0.0)](https://github.com/pugjs/pug)
 
 ## Aufbau
