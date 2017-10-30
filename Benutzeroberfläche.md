@@ -99,6 +99,8 @@ Mehr Infos über Mixins sind [hier](https://pugjs.org/language/mixins.html) zu f
                 .padder
                 p #{content}
 
+Die Root-Seite gibt zeigt eine Liste mit allen gespeicherten Artikeln in Kurzform dar.
+
 # Backend Webserver
 ## Einführung
 
