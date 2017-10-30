@@ -6,11 +6,14 @@ Im folgenden wird der technische Aufbau des Backend Webservers und der dazugehö
 
 # Frontend
 ## Einführung
+Um die Entwicklung des Frontends zu vereinfachen wird eine sogenannte "Template Engine" verwendet. Diese erlaubt es eine HTML Seite Serverseitig zu generieren und mit Inhalten zu füllen bevor sie an den Benutzer gesendet wird. 
 
 ## Vorraussetzungen
 * [pug.js (2.0.0)](https://github.com/pugjs/pug)
 
 ## Aufbau
+### Frame
+Jede Seite des Frontends wird von einem Frame umgeben. Dieses Frame beihaltet alle grundlegenden Headerinformationen 
 
 # Backend Webserver
 ## Einführung
