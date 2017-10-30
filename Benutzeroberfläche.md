@@ -68,6 +68,37 @@ Diese Mixins stellen einen einfacvhen Weg da um Pug Code wieder zu verwenden. Di
 
 Mehr Infos über Mixins sind [hier](https://pugjs.org/language/mixins.html) zu finden.
 
+### Artikel
+Ähnlich der Navbar werden Mixens auch bei Artikeln verwendet. Es wird zwischen Zwei Darstellungsarten von Artikeln unterschieden: Den Kurzfassungen der Artikel auf der Root-Seite (article) und einer ausführlichen Artikelbeschreibung (full_article). Beide werden in einem Bootstrap-Panel dargestellt, jedoch hat der kurze article nur einen Ausschnitt des Textes. Der Title verlinkt auf die full_article Version des Artikels. Zudem ist ein Button im Panel Kopf um die T2M Sounddatei zu generieren. Bei dem full_article wird der gesammte Text des Artikels angezeigt. Zudem wird entweder ein Button in dem Heading angezeigt um die T2M Sound Datei zu generieren (sollte diese noch nicht generiert worden sein) oder ein Audio Control um die Sounddatei abzuspielen (sollte diese schon generiert worden sein)
+
+    mixin article(id, title, content)
+        .panel.panel-default
+            .panel-heading
+                a(href="/articles/" + id) #{title}
+                .pull-right
+                    form(action="/playground/submit" method="post")
+                        input.form-control(type="hidden" id="title" name="Title" value={title}.title)
+                        textarea(style="display:none" id="Text" class="form-control" rows="10" name="Text") #{content}
+                        button.btn.btn-default(type="submit" value="submit") Listen to T2M
+
+            .panel-body #{content}
+
+    mixin full_article(title, content, soundFile)
+        .panel.panel-default
+            .panel-heading
+                h1 #{title}
+                if !soundFile
+                    form(action="/playground/submit" method="post")
+                        input.form-control(type="hidden" id="title" name="Title" value={title}.title)
+                        textarea(style="display:none" id="Text" class="form-control" rows="10" name="Text") #{content}
+                        button.btn.btn-default(type="submit" value="submit") Listen to T2M
+            .panel-body
+                if soundFile
+                    audio(controls autoplay)
+                        source(src=soundFile type="audio/wav")
+                .padder
+                p #{content}
+
 # Backend Webserver
 ## Einführung
 
