@@ -18,13 +18,15 @@ Das Backend wird in Form eines Node.js Webservers mit dem Express Framework bere
 Alle Pfade welche durch den Browser aufgerufen werden können und die dazugehörigen antworten müssen dem express framework bekannt gemacht werden. Es wird hier zwischen zwei Arten von Aufrufen unterschieden: HTTP-GET und HTTP-POST. Die GET Methode wird ausschließlich für den Aufruf von neuen Seiteninhalten verwenden, die POST Methode wird verwendet um Textdaten von dem Webinterface an das Backend zu versenden. Jeder Pfad bekommt 2 Parameter mit denen die Anfrageparameter ausgelesen werden können (req), und die Antwort erstellt werden kann (res).
 
 ### HTTP-Get
+Der Standardpfad wird aufgerufen wenn der Benutzer das erste Mal auf die Webseite gelangt. Dieser Pfad fürht zu einer "Index" Seite, welche eine Liste mit Artikeln darstellt.
+
     app.get("/", function(req, res){
         res.render("index", {
             articles: contentHandler.getArticles()
         })
     });
 
-Artikel
+Sobald der Benutzer einen Artiekl ausgewählt hat wird dieser in einer "Artikelsicht" einzeln dargestellt. Hierzu wird die ID des ausgewählten Artikels an den Router weiter gegeben, welche den Artikel dann aus dem ContentHandler laden kann und an den Renderer der "Artikelsicht" weiterleiten kann.
 
     app.get("/articles/:id", function(req, res){
         var articleID = req.params.id;
@@ -33,18 +35,20 @@ Artikel
         });
     });
 
-Soundfile
+Sollte der Nutzer den "Playground" aus der Menüleiste aussuchen wird dieser angezeigt.
+
+    app.get("/playground", function(req, res){
+        res.render("playground");
+    });
+
+Um eine generierte (Und damit auf dem Backend-System liegende) Sound-Datei von dem Media Player des Browsers angefordert so muss diese als Datei zurückgegeben werden.
 
     app.get("/SoundFiles/:fileName", function(req, res){
         let fileName = req.params.fileName;
         res.sendFile(__dirname + "/SoundFiles/" + fileName);
     });
 
-Playground
 
-    app.get("/playground", function(req, res){
-        res.render("playground");
-    });
 
 
 ### HTTP-Post
