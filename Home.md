@@ -20,7 +20,9 @@ Das klassische Printmedium als Nachrichtenquelle wird im Zeitalter der Digitalis
   
 [T2M CLI](https://github.com/AudiophileDev/T2M/wiki/Klassendiagramm-T2M-CLI)
 
-[Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
+&ensp;&ensp;[Kontrollfluss](https://github.com/AudiophileDev/T2M/wiki/Kontrollflussdiagramm-T2M-CLI)
+
+[Webserver](https://github.com/AudiophileDev/T2M/wiki/WebserverArchitektur)
 
 ### T2M CLI
 
@@ -28,8 +30,14 @@ Das klassische Printmedium als Nachrichtenquelle wird im Zeitalter der Digitalis
 
 [TextAnalyzer](https://github.com/AudiophileDev/T2M/wiki/TextAnalyzer)
 
-### Benutzeroberfläche
+### Webserver
   
 [Benutzeroberfläche](https://github.com/AudiophileDev/T2M/wiki/Benutzeroberfläche) 
 
-[Installation](https://github.com/AudiophileDev/T2M/wiki/BenutzeroberflächeInstallation) 
+[Installation](https://github.com/AudiophileDev/T2M/wiki/BenutzeroberflächeInstallation)
+
+### Über uns
+
+[Das Team](https://github.com/AudiophileDev/T2M/wiki/team) 
+
+![Audiophile](https://github.com/AudiophileDev/T2M/blob/master/img/audiophile_logo.png)
