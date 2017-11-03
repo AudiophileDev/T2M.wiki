@@ -41,15 +41,18 @@ In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite 
 ### Navbar
 Die navbar bietet einen einfachen Weg um die Testseite zu navigieren. Sie besteht aus 4 Mixins.
 
+```javascript
     include navbar-mixins
 
     +navbar("AudioPhile T2M")
         +navbar-link("Home", "/", "active")
         +navbar-link("Playground", "/playground")
         +navbar-link("Support", "#")
+```
 
 Diese Mixins stellen einen einfacvhen Weg da um Pug Code wieder zu verwenden. Die Navbar Mixins werden folgendermaßen definiert.
 
+```javascript
     mixin navbar(name)
         nav.navbar.navbar-default
             .container
@@ -68,12 +71,14 @@ Diese Mixins stellen einen einfacvhen Weg da um Pug Code wieder zu verwenden. Di
     mixin navbar-link(name, link, active)
         li(class=active)
             a(href=link) #{name} 
+```
 
 Mehr Infos über Mixins sind [hier](https://pugjs.org/language/mixins.html) zu finden.
 
 ### Artikel
 Ähnlich der Navbar werden Mixens auch bei Artikeln verwendet. Es wird zwischen Zwei Darstellungsarten von Artikeln unterschieden: Den Kurzfassungen der Artikel auf der Root-Seite (article) und einer ausführlichen Artikelbeschreibung (full_article). Beide werden in einem Bootstrap-Panel dargestellt, jedoch hat der kurze article nur einen Ausschnitt des Textes. Der Title verlinkt auf die full_article Version des Artikels. Zudem ist ein Button im Panel Kopf um die T2M Sounddatei zu generieren. Bei dem full_article wird der gesammte Text des Artikels angezeigt. Zudem wird entweder ein Button in dem Heading angezeigt um die T2M Sound Datei zu generieren (sollte diese noch nicht generiert worden sein) oder ein Audio Control um die Sounddatei abzuspielen (sollte diese schon generiert worden sein)
 
+```javascript
     mixin article(id, title, content)
         .panel.panel-default
             .panel-heading
@@ -101,7 +106,7 @@ Mehr Infos über Mixins sind [hier](https://pugjs.org/language/mixins.html) zu f
                         source(src=soundFile type="audio/wav")
                 .padder
                 p #{content}
-
+```
 Die Root-Seite gibt zeigt eine Liste mit allen gespeicherten Artikeln in Kurzform dar.
 
 # Backend Webserver
