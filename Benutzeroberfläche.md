@@ -17,7 +17,7 @@ Jede Seite des Frontends wird von einem Frame umgeben. Dieses Frame beihaltet al
 
 In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite angezeigt werden. Zunächst wird immer die Navbar angezeigt, darunter dann der Content block.
 
-```html
+```script
     doctype
     html( lang="en" )
         head
