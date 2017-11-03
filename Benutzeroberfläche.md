@@ -17,6 +17,7 @@ Jede Seite des Frontends wird von einem Frame umgeben. Dieses Frame beihaltet al
 
 In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite angezeigt werden. Zunächst wird immer die Navbar angezeigt, darunter dann der Content block.
 
+```html
     doctype
     html( lang="en" )
         head
@@ -35,6 +36,8 @@ In dem Body des Frames wird ein Container angelegt indem alle Inhalte der Seite 
             .container
                 include navbar
                 block content
+```
+
 ### Navbar
 Die navbar bietet einen einfachen Weg um die Testseite zu navigieren. Sie besteht aus 4 Mixins.
 
