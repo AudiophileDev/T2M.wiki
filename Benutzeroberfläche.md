@@ -125,39 +125,47 @@ Alle Pfade welche durch den Browser aufgerufen werden können und die dazugehör
 ### HTTP-Get
 Der Standardpfad wird aufgerufen wenn der Benutzer das erste Mal auf die Webseite gelangt. Dieser Pfad fürht zu einer "Index" Seite, welche eine Liste mit Artikeln darstellt.
 
+```javascript
     app.get("/", function(req, res){
         res.render("index", {
             articles: contentHandler.getArticles()
         })
     });
+```
 
 Sobald der Benutzer einen Artiekl ausgewählt hat wird dieser in einer "Artikelsicht" einzeln dargestellt. Hierzu wird die ID des ausgewählten Artikels an den Router weiter gegeben, welche den Artikel dann aus dem ContentHandler laden kann und an den Renderer der "Artikelsicht" weiterleiten kann.
 
+```javascript
     app.get("/articles/:id", function(req, res){
         var articleID = req.params.id;
         res.render("article", {
             article: contentHandler.getArticle(articleID)
         });
     });
+```
 
 Sollte der Nutzer den "Playground" aus der Menüleiste aussuchen wird dieser angezeigt.
 
+```javascript
     app.get("/playground", function(req, res){
         res.render("playground");
     });
+```
 
 Um eine generierte (Und damit auf dem Backend-System liegende) Sound-Datei von dem Media Player des Browsers angefordert so muss diese als Datei zurückgegeben werden.
 
+```javascript
     app.get("/SoundFiles/:fileName", function(req, res){
         let fileName = req.params.fileName;
         res.sendFile(__dirname + "/SoundFiles/" + fileName);
     });
-
+```
 
 
 
 ### HTTP-Post
 
+```javascript
     app.post("/playground/submit", function(req, res){
         var requestOptions = T2M.getRequestOptions(req.body);
         T2M.createSoundFile(requestOptions, function (error, pathToSoundFile) {
@@ -172,6 +180,7 @@ Um eine generierte (Und damit auf dem Backend-System liegende) Sound-Datei von d
             })
         });
     });
+```
 
 ## Content Handler
 
