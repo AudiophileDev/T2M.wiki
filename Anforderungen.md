@@ -1,6 +1,6 @@
 Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
 
-* T2M CLI
+* T2M CLI (Java)
   * Musik
     * Rhythmus
     * Melodie
@@ -13,7 +13,7 @@ Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
     * Datenbank vergleich
     * Stimmung ermitteln
     * einteilen in Sätze und Wörter
-* T2M Webserver
+* T2M Webserver (JavaScript)
   * Implementierung von T2M
 
 
