@@ -1,24 +1,4 @@
-Die in der Tabelle beschriebenen Anforderungen von T2M lassen sich folgenderweise kategorisieren:
-
-* T2M CLI (Java)
-  * Musik
-    * Rhythmus
-    * Melodie
-    * Harmonie
-    * Effekte
-    * Rhythmusgruppen
-    * Instrumentation
-    * Tonart
-    * Lautstärke
-    * Tonhöhe
-    * Tempo
-  * Textanalyse
-    * Datenbank vergleich
-    * Stimmung ermitteln
-    * einteilen in Sätze und Wörter
-* T2M Webserver (JavaScript)
-  * Implementierung von T2M
-
+Um die vorher beschriebenen Ziele umzusetzen wurden folgende Anforderungen im Gespräch mit unserem Kunden "SpiegelOnline" aufgeschrieben.
 
 <table>
   <tr>
@@ -155,3 +135,25 @@ Priorität: Hoch</td>
     <td>265</td>
   </tr>
 </table>
+
+Die in der Tabelle beschriebenen Anforderungen von T2M lassen sich folgenderweise kategorisieren:
+
+* T2M CLI (Java)
+  * Musik
+    * Rhythmus
+    * Melodie
+    * Harmonie
+    * Effekte
+    * Rhythmusgruppen
+    * Instrumentation
+    * Tonart
+    * Lautstärke
+    * Tonhöhe
+    * Tempo
+  * Textanalyse
+    * Datenbank vergleich
+    * Stimmung ermitteln
+    * einteilen in Sätze und Wörter
+* T2M Webserver (JavaScript)
+  * Implementierung von T2M
+
