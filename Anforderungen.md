@@ -6,6 +6,9 @@ Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
     * Melodie
     * Harmonie
     * Effekte
+    * Rhythmusgruppen
+    * Instrumentation
+    * Tonart
   * Textanalyse
     * Datenbank vergleich
     * Stimmung ermitteln
