@@ -115,7 +115,7 @@ F-EFF-70</td>
 Texte enthalten oft sehr metaphorische Ausdrücke, die dem Text noch einen sehr speziellen Charakter verleiht. Dies wird in der Musik durch perkussive Effekte und Bläsereinsätze realisiert. 
 Priorität: Mittel</td>
     <td>30</td>
-    <td> #13 ✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>F-UI-80</td>
