@@ -6,5 +6,7 @@ T2M wurde speziell entwickelt um Nachrichtenartikel einzusetzen. Trotzdem kann m
 
 Das T2M CLI wird in der Programmiersprache Java 8 programmiert. Der Webserver wird in JavaScript entwickelt. T2M ist dabei ein Produkt der Unternehmensgruppe Audiophile und wird von einem talentierten [Team](https://github.com/AudiophileDev/T2M/wiki/Das-Team) von 6 Entwicklern betreut.
 
+Weiter zu [Getting Started](https://github.com/AudiophileDev/T2M/wiki/Getting-Started)
+
 
 
