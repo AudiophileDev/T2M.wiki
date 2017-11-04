@@ -1,6 +1,6 @@
 Bei der Architektur von T2M wurden die folgende List zur Hilfe genutzt:
 
-* T2M CLI (Java)
+* [T2M CLI](https://github.com/AudiophileDev/T2M/wiki/Klassendiagramm-T2M-CLI)(Java)
   * Musik
     * Rhythmus
     * Melodie
@@ -16,7 +16,7 @@ Bei der Architektur von T2M wurden die folgende List zur Hilfe genutzt:
     * Datenbank vergleich
     * Stimmung ermitteln
     * einteilen in Sätze und Wörter
-* T2M Webserver (JavaScript)
+* [T2M Webserver](https://github.com/AudiophileDev/T2M/wiki/WebserverArchitektur)(JavaScript)
   * Implementierung von T2M
 
 Demnach sind wir auf die vorläufige Architektur gekommen: 
