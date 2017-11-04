@@ -19,7 +19,7 @@ Bei der Architektur von T2M wurden die folgende List zur Hilfe genutzt:
 * [T2M Webserver](https://github.com/AudiophileDev/T2M/wiki/WebserverArchitektur)(JavaScript)
   * Implementierung von T2M
 
-Demnach sind wir auf die vorläufige Architektur gekommen (Es handelt sich hierbei um eine Komponenten übersicht): 
+Demnach wurde folgende Architektur ausgearbeit (es handelt sich hierbei um eine Komponenten Übersicht): 
 
 ![Architektur1](https://github.com/AudiophileDev/T2M/blob/master/images/architektur1.png)
 
