@@ -1,4 +1,4 @@
-Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
+Die in der Tabelle beschriebenen Anforderungen von T2M lassen sich folgenderweise kategorisieren:
 
 * T2M CLI (Java)
   * Musik
