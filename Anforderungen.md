@@ -136,7 +136,7 @@ Priorität: Hoch</td>
   </tr>
 </table>
 
-Die in der Tabelle beschriebenen Anforderungen von T2M wurden dann folgenderweise kategorisiert. Diese Kategorisierung wird dann detailliert in der Architektur besprochen.
+Die in der Tabelle beschriebenen Anforderungen von T2M wurden dann folgenderweise kategorisiert. Diese Kategorisierung wird dann detailliert in der [Architektur](https://github.com/AudiophileDev/T2M/wiki/Architektur-Overview) besprochen.
 
 * T2M CLI (Java)
   * Musik
