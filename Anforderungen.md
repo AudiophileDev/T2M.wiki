@@ -1,4 +1,4 @@
-Um die vorher beschriebenen Ziele umsetzen zu köennen wurden folgende Anforderungen im Gespräch mit unserem Kunden "SpiegelOnline" aufgeschrieben:
+Um die vorher beschriebenen Ziele umsetzen zu können wurden folgende Anforderungen im Gespräch mit unserem Kunden "SpiegelOnline" aufgeschrieben:
 
 <table>
   <tr>
@@ -136,7 +136,7 @@ Priorität: Hoch</td>
   </tr>
 </table>
 
-Die in der Tabelle beschriebenen Anforderungen von T2M wurden dann folgenderweise kategorisiert. Diese Kategorisierung wird dann detailliert in der [Architektur](https://github.com/AudiophileDev/T2M/wiki/Architektur-Overview) besprochen.
+Die in der Tabelle beschriebenen Anforderungen von T2M wurden dann folgenderweise kategorisiert (Diese Kategorisierung wird dann detailliert in der [Architektur](https://github.com/AudiophileDev/T2M/wiki/Architektur-Overview) besprochen.). 
 
 * T2M CLI (Java)
   * Musik
