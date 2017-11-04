@@ -1,3 +1,5 @@
+folgende Ziele wurden im vorhinein mit SpiegelOnline festgelegt und umgesetzt:
+
 ### 1 Funktionalität  
 Mit Hilfe die Software T2M werden die Nachrichtenartikel in mindestens 15 sekunden langen Musikdateien (mp3) interpretiert. Dabei wird die Stimmung des Textes adaptiert und musikalisch wiedergeben. 
 Die Systemarchitektur soll nicht nur die Abhängigkeiten der wesentlichen Komponenten abbilden, sondern auch als grafische Darstellung des Zusammenhangs zwischen Textanalyse und Generierung der Musikkomponenten wie Rhythmus, Melodie usw. dienen. Diese erleichtert die spätere Implementierung, da die Programmierer sich nach der abgebildeten und festgelegten Architektur richten können.
