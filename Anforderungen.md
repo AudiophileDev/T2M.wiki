@@ -11,6 +11,7 @@ Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
     * Tonart
     * Lautstärke
     * Tonhöhe
+    * Tempo
   * Textanalyse
     * Datenbank vergleich
     * Stimmung ermitteln
