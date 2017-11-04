@@ -4,7 +4,7 @@ T2M besteht aus einem Command Line Interface (CLI) und einem zu Testzwecken entw
 
 T2M wurde speziell entwickelt um Nachrichtenartikel einzusetzen. Trotzdem kann man T2M in vielen verschieden Branchen einsetzen. Dadurch das die Musik **lizenzfrei und einzigartig** ist eignet sie sich nicht nur zur Zusammenfassung von journalistischen Texten, sondern kann auch beispielsweise in Spielen integriert werden.
 
-Das T2M CLI wird in der Programmiersprache Java 8 programmiert. Der Webserver wird in JavaScript entwickelt. T2M ist dabei ein Produkt der Unternehmensgruppe Audiophile und wird von einem Team von 6 Entwicklern betreut.
+Das T2M CLI wird in der Programmiersprache Java 8 programmiert. Der Webserver wird in JavaScript entwickelt. T2M ist dabei ein Produkt der Unternehmensgruppe Audiophile und wird von einem talentierten [Team](https://github.com/AudiophileDev/T2M/wiki/Das-Team) von 6 Entwicklern betreut.
 
 
 
