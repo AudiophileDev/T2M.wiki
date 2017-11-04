@@ -38,6 +38,6 @@ Das klassische Printmedium als Nachrichtenquelle wird im Zeitalter der Digitalis
 
 ### Über uns
 
-[Das Team](https://github.com/AudiophileDev/T2M/wiki/team) 
+[Das Team](https://github.com/AudiophileDev/T2M/wiki/Das-Team) 
 
 ![Audiophile](https://github.com/AudiophileDev/T2M/blob/master/img/audiophile_logo.png)
