@@ -1,4 +1,4 @@
-Um die vorher beschriebenen Ziele umzusetzen wurden folgende Anforderungen im Gespräch mit unserem Kunden "SpiegelOnline" aufgeschrieben.
+Um die vorher beschriebenen Ziele umsetzen zu köennen wurden folgende Anforderungen im Gespräch mit unserem Kunden "SpiegelOnline" aufgeschrieben:
 
 <table>
   <tr>
@@ -136,7 +136,7 @@ Priorität: Hoch</td>
   </tr>
 </table>
 
-Die in der Tabelle beschriebenen Anforderungen von T2M lassen sich folgenderweise kategorisieren:
+Die in der Tabelle beschriebenen Anforderungen von T2M wurden dann folgenderweise kategorisiert. Diese Kategorisierung wird dann detailliert in der Architektur besprochen.
 
 * T2M CLI (Java)
   * Musik
@@ -156,4 +156,3 @@ Die in der Tabelle beschriebenen Anforderungen von T2M lassen sich folgenderweis
     * einteilen in Sätze und Wörter
 * T2M Webserver (JavaScript)
   * Implementierung von T2M
-
