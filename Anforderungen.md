@@ -3,7 +3,7 @@
     <td>ID</td>
     <td>Beschreibung</td>
     <td>Aufwand in Stunden</td>
-    <td>Implementiert</td>
+    <td>Implemen-tiert</td>
   </tr>
   <tr>
     <td>F-X</td>
