@@ -1,9 +1,17 @@
 Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
 
-* Musik
- * Test
-* Textanalyse
- * Test
+* T2M CLI
+  * Musik
+    * Rhythmus
+    * Melodie
+    * Harmonie
+    * Effekte
+  * Textanalyse
+    * Datenbank vergleich
+    * Stimmung ermitteln
+    * einteilen in Sätze und Wörter
+* T2M Webserver
+  * Implementierung von T2M
 
 
 <table>
