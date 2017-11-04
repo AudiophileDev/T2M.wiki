@@ -1,3 +1,11 @@
+Die Anforderungen von T2M lassen sich in X Kategorieren einteilen:
+
+* Musik
+⋅⋅* Test
+* Textanalyse
+⋅⋅* Test
+
+
 <table>
   <tr>
     <td>ID</td>
