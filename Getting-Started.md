@@ -12,7 +12,7 @@ Zum benutzen vom T2M CLI:
   
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type>`
 
-Zusätzlich kann man noch _"precise search"_ aktivieren:  
+Zusätzlich kann man noch _"precise search"_ mit dem Argument "-p" aktivieren:  
   
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type> -p`
 
@@ -24,6 +24,4 @@ Beispiel:
   
 Als Ausgangsdatei kann man zwischen den Musikformaten _.mp3 .mid .wav_ entscheiden  
   
-### Precise Search  
-  
-bla bla bla
+mehr zu [Precise Search](https://github.com/AudiophileDev/T2M/wiki/Database)
