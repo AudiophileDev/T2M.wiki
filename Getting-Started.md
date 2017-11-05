@@ -8,7 +8,7 @@ Das T2M Command Line Interface ist das go-to tool zum generieren von textbasiert
 
 ### Usage
 
-Zum benutzen von T2M:  
+Zum benutzen vom T2M CLI:  
   
 `java -jar T2M.jar <articlefile> <outputfile> <databasefile> -o <output type>`
 
