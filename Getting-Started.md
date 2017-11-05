@@ -19,9 +19,9 @@ Zusätzlich kann man noch _"precise search"_ mit dem Argument "-p" aktivieren:
 Beispiel:  
   
 `java -jar T2M.jar Artikel1.txt C:\Desktop database.csv -o mp3 -p`
+  
+mehr zu [Precise Search](https://github.com/AudiophileDev/T2M/wiki/Database)
 
 ### Output type
   
 Als Ausgangsdatei kann man zwischen den Musikformaten _.mp3 .mid .wav_ entscheiden  
-  
-mehr zu [Precise Search](https://github.com/AudiophileDev/T2M/wiki/Database)
