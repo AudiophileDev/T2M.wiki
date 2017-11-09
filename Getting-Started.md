@@ -2,7 +2,7 @@ Das T2M Command Line Interface ist das go-to tool zum generieren von textbasiert
 
 ### Installation:
 
-1. Lade die T2M.zip herunter
+1. Lade die T2M.zip [hier](https://github.com/AudiophileDev/T2M/archive/master.zip) herunter
 2. Entpacke die .zip Datei
 3. Rufe die App über die Kommandozeile auf
 
